@@ -93,3 +93,9 @@ out:
 ```
 
 * pmd_huge can be used to check whether an entry is a hugepage or not
+
+## Several usefual links:
+1. hugepag分析(https://ggaaooppeenngg.github.io/zh-CN/2017/04/30/hugepage-%E5%88%86%E6%9E%90)
+2. [hugepage in kernel, more details](https://www.ibm.com/developerworks/cn/linux/1305_zhangli_hugepage/)
+
+![hugetable in linux](https://ggaaooppeenngg.github.io/zh-CN/2017/04/30/hugepage-%E5%88%86%E6%9E%90/table.png)
