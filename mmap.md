@@ -1,0 +1,9 @@
+```
+18940:   ./testcli
+         Address Perm     Offset Device    Inode  Size KernelPageSize MMUPageSize  Rss Pss Shared_Clean Shared_Dirty Private_Clean Private_Dirty Referenced Anonymous LazyFree AnonHugePages ShmemPmdMapped Shared_Hugetlb Private_Hugetlb Sw
+ap SwapPss Locked                               VmFlagsMapping
+       600000000 rw-p   00000000  00:0e   388315  2048           2048        2048    0   0            0            0             0             0          0         0        0             0              0              0            2048
+ 0       0      0             rd wr mr mw me de ht sd  anon_hugepage (deleted)
+       700000000 rw-p 2738200000  00:06      338   980              4           4    0   0            0            0             0             0          0         0        0             0              0              0               0
+ 0       0      0 rd wr mr mw me pf io de ac ar dd sd  mcas
+```
