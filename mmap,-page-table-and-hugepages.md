@@ -15,3 +15,7 @@ ap SwapPss Locked                               VmFlagsMapping
 applications are going to use only shmat/shmget system calls or mmap with
 MAP_HUGETLB.  For an example of how to use mmap with MAP_HUGETLB see map_hugetlb
 below._
+* This is an example of how we can use huge page in kernel module (https://lkml.org/lkml/2009/9/14/18)
+* the [hugetlb_file_setup](https://elixir.bootlin.com/linux/v4.2/ident/hugetlb_file_setup) call is used in :
+  * /mm/map
+  * /ipc/shm
