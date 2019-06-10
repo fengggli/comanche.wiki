@@ -9,4 +9,9 @@ ap SwapPss Locked                               VmFlagsMapping
  0       0      0 rd wr mr mw me pf io de ac ar dd sd  mcas
 ```
 
-* page table hierachy : https://lwn.net/Articles/117749/
+* page table hierarchy : https://lwn.net/Articles/117749/
+* kernel documentation of hugepage: https://www.kernel.org/doc/Documentation/vm/hugetlbpage.txt
+  * _Also, it is important to note that no such mount command is required if
+applications are going to use only shmat/shmget system calls or mmap with
+MAP_HUGETLB.  For an example of how to use mmap with MAP_HUGETLB see map_hugetlb
+below._
