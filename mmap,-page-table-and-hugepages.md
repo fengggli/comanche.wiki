@@ -148,3 +148,8 @@ vm_fault_t handle_mm_fault(struct vm_area_struct *vma, unsigned long address,
 }
 EXPORT_SYMBOL_GPL(handle_mm_fault);
 ```
+
+## place the VM_HUGETLB is set:
+```
+https://elixir.bootlin.com/linux/v4.15.18/source/fs/hugetlbfs/inode.c#L131
+```
