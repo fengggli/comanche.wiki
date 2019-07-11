@@ -5,3 +5,4 @@
 ```
 sudo ./mlnxofedinstall --add-kernel-support
 ```
+* fi_getinfo (61)
